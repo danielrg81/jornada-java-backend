@@ -1,5 +1,13 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World! Ambiente Java 25 configurado.");
+        String nome = "Daniel";
+        int aulasTotais = 18;
+        double progresso = 5.5;
+        boolean ambientePronto = true;
+
+        System.out.println("Aluno: " + nome);
+        System.out.println("Total de aulas: " + aulasTotais);
+        System.out.println("Progresso atual (%): " + progresso);
+        System.out.println("Ambiente configurado? " + ambientePronto);
     }
 }
