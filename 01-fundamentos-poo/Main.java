@@ -1,9 +1,5 @@
 public class Main {
     public static void main(String[] args) {
-        String aluno = "Daniel";
-        int aulasConcluidas = 0;
-        int aulasTotais = 18;
-
         String[] fasesDoCurso = {
                 "Fundamentos e POO",
                 "Java Intermediário",
@@ -11,16 +7,22 @@ public class Main {
                 "Spring Boot e Cloud"
         };
 
-        System.out.println("Aluno: " + aluno);
-        System.out.println("Fase atual: " + fasesDoCurso[0]);
-        System.out.println("Total de fases planejadas: " + fasesDoCurso.length);
+        System.out.println("=== Roadmap do Curso ===");
+        for (int i = 0; i < fasesDoCurso.length; i++) {
+            System.out.println("Fase " + (i + 1) + ": " + fasesDoCurso[i]);
+        }
 
-        if (aulasConcluidas == aulasTotais) {
-            System.out.println("Status: Curso 100% concluído!");
-        } else if (aulasConcluidas > 0) {
-            System.out.println("Status: Em andamento (" + aulasConcluidas + " de " + aulasTotais + " aulas).");
-        } else {
-            System.out.println("Status: Curso ainda não iniciado.");
+        System.out.println("\n=== Simulação de Progresso ===");
+        int aula = 1;
+        int totalAulas = 18;
+
+        while (aula <= 3) {
+            // Multiplicamos por 100.0 (double) para não perder as casas decimais na divisão inteira
+            double percentualExato = (aula * 100.0) / totalAulas;
+            int percentualInteiro = (int) percentualExato; // Casting explícito para int
+
+            System.out.println("Aula " + aula + " concluída -> " + percentualInteiro + "% do curso");
+            aula++;
         }
     }
 }
